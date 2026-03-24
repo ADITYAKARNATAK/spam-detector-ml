@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Spam Detector Game</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+
+<body>
+
+
+<div class="floating">
+
+<span>😂</span>
+<span>💀</span>
+<span>📩</span>
+<span>🤖</span>
+<span>😡</span>
+<span>😄</span>
+
+</div>
+
+
+
+<div class="main">
+
+
+<div class="card">
+
+
+<h1 class="title">
+  Spam Detector
+</h1>
+
+
+<p class="subtitle">
+Type message and see if AI gets angry 😈
+</p>
+
+
+
+<form method="POST" id="form">
+
+
+<textarea
+name="message"
+id="message"
+placeholder="Type something..."
+></textarea>
+
+
+<button id="btn">
+SCAN 🚀
+</button>
+
+
+</form>
+
+
+
+<div id="emoji" class="emoji">
+😐
+</div>
+
+
+<div id="result" class="result">
+
+{{ result }}
+
+</div>
+
+
+
+<canvas id="confetti"></canvas>
+
+
+</div>
+
+
+</div>
+
+
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
